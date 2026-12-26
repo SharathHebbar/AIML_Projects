@@ -1,0 +1,16 @@
+[project]
+name = "pubmed-auditor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "groq>=1.7.0",
+    "openai>=3.76.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.3",
+    "requests>=2.34.2",
+    "streamlit>=1.69.0",
+]
